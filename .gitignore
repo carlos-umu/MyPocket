@@ -1,0 +1,35 @@
+# --- Archivos compilados y Logs de Java ---
+GestionGastos/**/*.class
+GestionGastos/**/*.log
+
+# --- Maven ---
+# Para no subir a github el contenido de la carpeta target (instrucción profe)
+GestionGastos/target/
+
+# --- Eclipse IDE (Archivos de configuración locales) ---
+GestionGastos/.metadata/
+GestionGastos/.classpath
+GestionGastos/.project
+GestionGastos/.settings/
+
+# --- BlueJ ---
+GestionGastos/**/*.ctxt
+
+# --- Mobile Tools for Java (J2ME) ---
+GestionGastos/.mtj.tmp/
+
+# --- Paquetes y Archivos Comprimidos ---
+GestionGastos/**/*.jar
+GestionGastos/**/*.war
+GestionGastos/**/*.nar
+GestionGastos/**/*.ear
+GestionGastos/**/*.zip
+GestionGastos/**/*.tar.gz
+GestionGastos/**/*.rar
+
+# --- PDFs (por si acaso) ---
+GestionGastos/**/*.pdf
+
+# --- Logs de errores de la Máquina Virtual (JVM) ---
+GestionGastos/hs_err_pid*
+GestionGastos/replay_pid*

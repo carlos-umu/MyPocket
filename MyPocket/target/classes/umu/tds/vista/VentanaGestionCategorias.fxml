@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" 
+            fx:controller="umu.tds.vista.VentanaGestionCategoriasController"
+            prefWidth="400" prefHeight="350">
+    <center>
+        <VBox spacing="10">
+            <padding><Insets top="15" right="15" bottom="15" left="15"/></padding>
+            
+            <Label text="Categorías Disponibles" style="-fx-font-weight: bold;"/>
+            
+            <ListView fx:id="listaCategorias" VBox.vgrow="ALWAYS"/>
+            
+            <Button fx:id="btnEliminar" text="Eliminar Seleccionada" onAction="#handleEliminar" 
+                    maxWidth="Infinity" style="-fx-background-color: #ffcccc;"/>
+            
+            <Separator/>
+            
+            <Label text="Añadir Nueva:"/>
+            <HBox spacing="10">
+                <TextField fx:id="txtNuevaCategoria" promptText="Nombre..." HBox.hgrow="ALWAYS"/>
+                <Button text="Añadir" onAction="#handleAnadir"/>
+            </HBox>
+            
+        </VBox>
+    </center>
+</BorderPane>

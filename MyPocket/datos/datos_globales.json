@@ -1,0 +1,679 @@
+{
+  "categorias" : [ {
+    "nombre" : "Alimentación"
+  }, {
+    "nombre" : "Transporte"
+  }, {
+    "nombre" : "Entretenimiento"
+  }, {
+    "nombre" : "Comida"
+  }, {
+    "nombre" : "Gasolina"
+  }, {
+    "nombre" : "Transporte Público"
+  }, {
+    "nombre" : "Ocio"
+  }, {
+    "nombre" : "Reparaciones"
+  }, {
+    "nombre" : "Gastos Médicos"
+  }, {
+    "nombre" : "Regalos"
+  }, {
+    "nombre" : "caca"
+  } ],
+  "cuentas" : [ {
+    "tipoImplementacion" : "CuentaPersonal",
+    "id" : "17f96ec5-999c-4abc-a1f8-e56453ed5778",
+    "nombre" : "Personal",
+    "gastos" : [ {
+      "id" : "f90123cc-ed10-4795-8517-008864f972d2",
+      "cantidad" : 4.5,
+      "fecha" : [ 2022, 3, 2 ],
+      "categoria" : "Comida",
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "0e269f20-49f2-4621-a11d-71f4cceac292",
+      "cantidad" : 45.0,
+      "fecha" : [ 2022, 3, 1 ],
+      "categoria" : "Alimentación",
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "904c1324-857e-497e-9cfc-c7b364a0db8f",
+      "cantidad" : 1.5,
+      "fecha" : [ 2022, 3, 1 ],
+      "categoria" : "Transporte Público",
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "ed0377d4-f0f9-4ad8-8db4-1751edd796c6",
+      "cantidad" : 2.99,
+      "fecha" : [ 2022, 2, 27 ],
+      "categoria" : "Ocio",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "84c21385-b698-4626-8ad0-b5a5fa03ca04",
+      "cantidad" : 7.5,
+      "fecha" : [ 2022, 2, 26 ],
+      "categoria" : "Reparaciones",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "6496b59a-0ec1-45a5-96bc-8cf36265d1ad",
+      "cantidad" : 5.25,
+      "fecha" : [ 2022, 2, 26 ],
+      "categoria" : "Comida",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "b870643a-96d1-4b28-9ce4-136c4cab2675",
+      "cantidad" : 12.75,
+      "fecha" : [ 2022, 2, 25 ],
+      "categoria" : "Gastos Médicos",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "a755f9b4-8ebc-4c8a-98ea-7dcbcf0bbb37",
+      "cantidad" : 11.0,
+      "fecha" : [ 2022, 2, 24 ],
+      "categoria" : "Transporte Público",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "696642f6-898c-4bf1-beed-e064d9027322",
+      "cantidad" : 20.0,
+      "fecha" : [ 2022, 2, 23 ],
+      "categoria" : "Gasolina",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "c02ccbf1-c12c-4ce2-8435-f73bbd70afb8",
+      "cantidad" : 5.99,
+      "fecha" : [ 2022, 2, 21 ],
+      "categoria" : "Ocio",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "6a212289-693d-46a3-8e4f-eea41612ebbe",
+      "cantidad" : 3.2,
+      "fecha" : [ 2022, 2, 21 ],
+      "categoria" : "Comida",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "2838a798-1a7c-4c2d-9dfa-8ff8e74ac6a1",
+      "cantidad" : 4.5,
+      "fecha" : [ 2022, 3, 2 ],
+      "categoria" : "Comida",
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "582391b4-a170-40b4-9f28-c6a3e5fe8de5",
+      "cantidad" : 45.0,
+      "fecha" : [ 2022, 3, 1 ],
+      "categoria" : "Gasolina",
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "fffeccfb-6dba-4a17-ae2b-5c20cd9c76dd",
+      "cantidad" : 1.5,
+      "fecha" : [ 2022, 3, 1 ],
+      "categoria" : "Transporte Público",
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "02634d01-63b3-432f-978f-45753187e4a1",
+      "cantidad" : 2.99,
+      "fecha" : [ 2022, 2, 27 ],
+      "categoria" : "Ocio",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "547a7c45-302f-4519-9924-e9bdb1c10116",
+      "cantidad" : 7.5,
+      "fecha" : [ 2022, 2, 26 ],
+      "categoria" : "Reparaciones",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "c3d7ec4c-4879-41c9-aef9-7e7bafb41cea",
+      "cantidad" : 5.25,
+      "fecha" : [ 2022, 2, 26 ],
+      "categoria" : "Comida",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "99a398f9-cc83-493d-bc44-cfe1163a6c8c",
+      "cantidad" : 11.0,
+      "fecha" : [ 2022, 2, 24 ],
+      "categoria" : "Transporte Público",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "4e58e471-a527-4ac7-b41f-f1f3d37b0f4d",
+      "cantidad" : 20.0,
+      "fecha" : [ 2022, 2, 23 ],
+      "categoria" : "Gasolina",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "042a2b05-853e-4ed4-a783-765f3d84d541",
+      "cantidad" : 5.99,
+      "fecha" : [ 2022, 2, 21 ],
+      "categoria" : "Ocio",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "24219311-f851-4619-8ce5-9a285603884e",
+      "cantidad" : 3.2,
+      "fecha" : [ 2022, 2, 21 ],
+      "categoria" : "Comida",
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    } ]
+  }, {
+    "tipoImplementacion" : "CuentaCompartida",
+    "id" : "f675427a-4ab6-43f8-abe8-2133d9c9295b",
+    "nombre" : "Compartida 2",
+    "gastos" : [ {
+      "id" : "30825c76-089e-4bc3-ad9f-d62bf1644f50",
+      "cantidad" : 3.99,
+      "fecha" : [ 2022, 3, 1 ],
+      "categoria" : "Ocio",
+      "pagadoPor" : {
+        "nombre" : "Me"
+      },
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "23031135-5c31-4eba-a9a8-e6c7d749bcfe",
+      "cantidad" : 12.0,
+      "fecha" : [ 2022, 3, 1 ],
+      "categoria" : "Ocio",
+      "pagadoPor" : {
+        "nombre" : "Bob"
+      },
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "a28227a8-1d37-45c9-80f4-13f365dd7c2f",
+      "cantidad" : 32.4,
+      "fecha" : [ 2022, 2, 28 ],
+      "categoria" : "Comida",
+      "pagadoPor" : {
+        "nombre" : "Greta"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 9
+    }, {
+      "id" : "79ed0c71-a745-45bf-af62-b60ceec8be43",
+      "cantidad" : 21.0,
+      "fecha" : [ 2022, 2, 26 ],
+      "categoria" : "Comida",
+      "pagadoPor" : {
+        "nombre" : "Paco"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "0c806934-7853-4759-be6a-4dfcff97cf71",
+      "cantidad" : 20.0,
+      "fecha" : [ 2022, 2, 26 ],
+      "categoria" : "Transporte Público",
+      "pagadoPor" : {
+        "nombre" : "Betty"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "bee06d5f-6fa1-4660-84d6-f799c5e23cb0",
+      "cantidad" : 4.99,
+      "fecha" : [ 2022, 2, 24 ],
+      "categoria" : "Ocio",
+      "pagadoPor" : {
+        "nombre" : "Bob"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "e7ec8492-a377-41ef-a8f9-c89f8e2840cb",
+      "cantidad" : 15.0,
+      "fecha" : [ 2022, 2, 23 ],
+      "categoria" : "Regalos",
+      "pagadoPor" : {
+        "nombre" : "Greta"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "7a22e1d2-d08a-4849-943b-7edea1b43ac4",
+      "cantidad" : 14.5,
+      "fecha" : [ 2022, 2, 22 ],
+      "categoria" : "Transporte Público",
+      "pagadoPor" : {
+        "nombre" : "Bob"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "2b8a32eb-4711-4089-a348-e2e0a8c7b96a",
+      "cantidad" : 8.4,
+      "fecha" : [ 2022, 2, 21 ],
+      "categoria" : "Gastos Médicos",
+      "pagadoPor" : {
+        "nombre" : "Betty"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "93433823-85a3-4db9-9d84-d1c9e4b0684e",
+      "cantidad" : 3.99,
+      "fecha" : [ 2022, 3, 1 ],
+      "categoria" : "Ocio",
+      "pagadoPor" : {
+        "nombre" : "Me"
+      },
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "2a0a8150-f755-4e3d-b064-050c4b6cb16c",
+      "cantidad" : 12.0,
+      "fecha" : [ 2022, 3, 1 ],
+      "categoria" : "Ocio",
+      "pagadoPor" : {
+        "nombre" : "Bob"
+      },
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "1ab0a283-ae22-41d1-a338-31faaca22d82",
+      "cantidad" : 32.4,
+      "fecha" : [ 2022, 2, 28 ],
+      "categoria" : "Comida",
+      "pagadoPor" : {
+        "nombre" : "Greta"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 9
+    }, {
+      "id" : "ad98b231-7cc8-4a63-b078-ae6977097e31",
+      "cantidad" : 21.0,
+      "fecha" : [ 2022, 2, 26 ],
+      "categoria" : "Comida",
+      "pagadoPor" : {
+        "nombre" : "Paco"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "84343286-59a9-44bc-a779-211e1bd1ff93",
+      "cantidad" : 20.0,
+      "fecha" : [ 2022, 2, 26 ],
+      "categoria" : "Transporte Público",
+      "pagadoPor" : {
+        "nombre" : "Betty"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "2f8ec335-a294-452e-a8bd-2c5b68ca3340",
+      "cantidad" : 4.99,
+      "fecha" : [ 2022, 2, 24 ],
+      "categoria" : "Ocio",
+      "pagadoPor" : {
+        "nombre" : "Bob"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "56e95b2c-91e7-489d-8c69-7263d4b2efb7",
+      "cantidad" : 15.0,
+      "fecha" : [ 2022, 2, 23 ],
+      "categoria" : "Regalos",
+      "pagadoPor" : {
+        "nombre" : "Greta"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "6591e9d5-7244-447d-afe6-a3ebb193d437",
+      "cantidad" : 14.5,
+      "fecha" : [ 2022, 2, 22 ],
+      "categoria" : "Transporte Público",
+      "pagadoPor" : {
+        "nombre" : "Bob"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "904d32ae-1804-4402-afcb-3079ffc758d6",
+      "cantidad" : 8.4,
+      "fecha" : [ 2022, 2, 21 ],
+      "categoria" : "Gastos Médicos",
+      "pagadoPor" : {
+        "nombre" : "Betty"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    } ],
+    "personas" : [ {
+      "nombre" : "Me"
+    }, {
+      "nombre" : "Bob"
+    }, {
+      "nombre" : "Greta"
+    }, {
+      "nombre" : "Paco"
+    }, {
+      "nombre" : "Betty"
+    } ],
+    "tipoReparto" : "EQUITATIVO",
+    "porcentajes" : { },
+    "saldos" : {
+      "Me" : -44.932,
+      "Bob" : 10.068000000000005,
+      "Greta" : 41.888,
+      "Paco" : -10.911999999999999,
+      "Betty" : 3.887999999999998
+    }
+  }, {
+    "tipoImplementacion" : "CuentaCompartida",
+    "id" : "b0845862-aa2f-4f22-937c-690a0c5441ea",
+    "nombre" : "Compartida 1",
+    "gastos" : [ {
+      "id" : "371fe772-c0b3-460d-be4a-6440a45f8856",
+      "cantidad" : 6.0,
+      "fecha" : [ 2022, 3, 2 ],
+      "categoria" : "Transporte Público",
+      "pagadoPor" : {
+        "nombre" : "Anthony"
+      },
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "20e694af-e2cf-4fe2-b707-7fdf68bc43b5",
+      "cantidad" : 18.5,
+      "fecha" : [ 2022, 3, 1 ],
+      "categoria" : "Comida",
+      "pagadoPor" : {
+        "nombre" : "Stephani"
+      },
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "f5d2d4dc-012e-4b44-a6d5-d9f1b328af98",
+      "cantidad" : 9.9,
+      "fecha" : [ 2022, 2, 28 ],
+      "categoria" : "Regalos",
+      "pagadoPor" : {
+        "nombre" : "Mark"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 9
+    }, {
+      "id" : "b4090e61-943a-4121-8a38-bf6e23ee7285",
+      "cantidad" : 30.0,
+      "fecha" : [ 2022, 2, 26 ],
+      "categoria" : "Gasolina",
+      "pagadoPor" : {
+        "nombre" : "Anthony"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "22d9ccab-bf11-4513-96d7-52a54e3bf461",
+      "cantidad" : 6.0,
+      "fecha" : [ 2022, 2, 26 ],
+      "categoria" : "Ocio",
+      "pagadoPor" : {
+        "nombre" : "Mark"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "f5e283ad-9518-4074-9931-24eb279336f5",
+      "cantidad" : 28.0,
+      "fecha" : [ 2022, 2, 24 ],
+      "categoria" : "Comida",
+      "pagadoPor" : {
+        "nombre" : "Stephani"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "8c93fc79-5448-4dc5-9fc5-451b7b99cbea",
+      "cantidad" : 24.6,
+      "fecha" : [ 2022, 2, 23 ],
+      "categoria" : "Comida",
+      "pagadoPor" : {
+        "nombre" : "Anthony"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "12951516-41a8-43d1-899d-42f09c463eaf",
+      "cantidad" : 19.8,
+      "fecha" : [ 2022, 2, 21 ],
+      "categoria" : "Reparaciones",
+      "pagadoPor" : {
+        "nombre" : "Mark"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "7d12c864-93b7-4550-808b-816c49546089",
+      "cantidad" : 16.0,
+      "fecha" : [ 2022, 2, 20 ],
+      "categoria" : "Ocio",
+      "pagadoPor" : {
+        "nombre" : "Stephani"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 7
+    }, {
+      "id" : "9ca1e7e2-ddd6-4550-9a6b-2599dd6d852f",
+      "cantidad" : 1.0,
+      "fecha" : [ 2026, 1, 20 ],
+      "categoria" : "Regalos",
+      "pagadoPor" : {
+        "nombre" : "Stephani"
+      },
+      "ano" : 2026,
+      "mes" : 1,
+      "semana" : 4
+    }, {
+      "id" : "498de40b-6768-4f4f-a860-106c6897e4cb",
+      "cantidad" : 6.0,
+      "fecha" : [ 2022, 3, 2 ],
+      "categoria" : "Transporte Público",
+      "pagadoPor" : {
+        "nombre" : "Anthony"
+      },
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "21839f6a-adea-4af5-9735-ed6fb8c43b2e",
+      "cantidad" : 18.5,
+      "fecha" : [ 2022, 3, 1 ],
+      "categoria" : "Comida",
+      "pagadoPor" : {
+        "nombre" : "Stephani"
+      },
+      "ano" : 2022,
+      "mes" : 3,
+      "semana" : 9
+    }, {
+      "id" : "e3265c45-9cc8-46c6-9448-4495031fe444",
+      "cantidad" : 9.9,
+      "fecha" : [ 2022, 2, 28 ],
+      "categoria" : "Regalos",
+      "pagadoPor" : {
+        "nombre" : "Mark"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 9
+    }, {
+      "id" : "032b9852-7386-462c-a6f5-4c91a3a64585",
+      "cantidad" : 30.0,
+      "fecha" : [ 2022, 2, 26 ],
+      "categoria" : "Gasolina",
+      "pagadoPor" : {
+        "nombre" : "Anthony"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "1fdb7588-5886-4cc1-919b-be97baf6e9a7",
+      "cantidad" : 6.0,
+      "fecha" : [ 2022, 2, 26 ],
+      "categoria" : "Ocio",
+      "pagadoPor" : {
+        "nombre" : "Mark"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "a6c54cf1-a97f-4215-b46d-5c3253a262f5",
+      "cantidad" : 28.0,
+      "fecha" : [ 2022, 2, 24 ],
+      "categoria" : "Comida",
+      "pagadoPor" : {
+        "nombre" : "Stephani"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "84d7a179-00e7-4f36-a75f-3fc774b42317",
+      "cantidad" : 24.6,
+      "fecha" : [ 2022, 2, 23 ],
+      "categoria" : "Comida",
+      "pagadoPor" : {
+        "nombre" : "Anthony"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "16273563-b7f4-4f0d-ae78-b363313ffa74",
+      "cantidad" : 19.8,
+      "fecha" : [ 2022, 2, 21 ],
+      "categoria" : "Reparaciones",
+      "pagadoPor" : {
+        "nombre" : "Mark"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 8
+    }, {
+      "id" : "66394080-0b3a-458f-b4e9-cc21f25b71ef",
+      "cantidad" : 16.0,
+      "fecha" : [ 2022, 2, 20 ],
+      "categoria" : "Ocio",
+      "pagadoPor" : {
+        "nombre" : "Stephani"
+      },
+      "ano" : 2022,
+      "mes" : 2,
+      "semana" : 7
+    } ],
+    "personas" : [ {
+      "nombre" : "Anthony"
+    }, {
+      "nombre" : "Stephani"
+    }, {
+      "nombre" : "Mark"
+    } ],
+    "tipoReparto" : "EQUITATIVO",
+    "porcentajes" : { },
+    "saldos" : {
+      "Anthony" : 15.0,
+      "Stephani" : 19.799999999999997,
+      "Mark" : -34.8
+    }
+  } ],
+  "alertas" : [ {
+    "id" : "46413a72-3f78-4700-bafd-0e6bcd919c1b",
+    "limite" : 12.0,
+    "categoria" : "Gastos Médicos",
+    "mostrada" : false,
+    "fechaCreacion" : [ 2026, 1, 20 ],
+    "tipoAlerta" : {
+      "tipo" : "Semanal"
+    },
+    "nombrePeriodo" : "semanal"
+  } ],
+  "notificaciones" : [ ],
+  "personas" : [ {
+    "nombre" : "Me"
+  }, {
+    "nombre" : "Bob"
+  }, {
+    "nombre" : "Greta"
+  }, {
+    "nombre" : "Paco"
+  }, {
+    "nombre" : "Betty"
+  }, {
+    "nombre" : "Anthony"
+  }, {
+    "nombre" : "Stephani"
+  }, {
+    "nombre" : "Mark"
+  } ]
+}
