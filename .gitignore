@@ -1,35 +1,35 @@
 # --- Archivos compilados y Logs de Java ---
-GestionGastos/**/*.class
-GestionGastos/**/*.log
+MyPocket/**/*.class
+MyPocket/**/*.log
 
 # --- Maven ---
 # Para no subir a github el contenido de la carpeta target (instrucción profe)
-GestionGastos/target/
+MyPocket/target/
 
 # --- Eclipse IDE (Archivos de configuración locales) ---
-GestionGastos/.metadata/
-GestionGastos/.classpath
-GestionGastos/.project
-GestionGastos/.settings/
+MyPocket/.metadata/
+MyPocket/.classpath
+MyPocket/.project
+MyPocket/.settings/
 
 # --- BlueJ ---
-GestionGastos/**/*.ctxt
+MyPocket/**/*.ctxt
 
 # --- Mobile Tools for Java (J2ME) ---
-GestionGastos/.mtj.tmp/
+MyPocket/.mtj.tmp/
 
 # --- Paquetes y Archivos Comprimidos ---
-GestionGastos/**/*.jar
-GestionGastos/**/*.war
-GestionGastos/**/*.nar
-GestionGastos/**/*.ear
-GestionGastos/**/*.zip
-GestionGastos/**/*.tar.gz
-GestionGastos/**/*.rar
+MyPocket/**/*.jar
+MyPocket/**/*.war
+MyPocket/**/*.nar
+MyPocket/**/*.ear
+MyPocket/**/*.zip
+MyPocket/**/*.tar.gz
+MyPocket/**/*.rar
 
 # --- PDFs (por si acaso) ---
-GestionGastos/**/*.pdf
+MyPocket/**/*.pdf
 
 # --- Logs de errores de la Máquina Virtual (JVM) ---
-GestionGastos/hs_err_pid*
-GestionGastos/replay_pid*
+MyPocket/hs_err_pid*
+MyPocket/replay_pid*

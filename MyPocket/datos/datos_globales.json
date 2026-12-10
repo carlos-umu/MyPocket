@@ -19,8 +19,6 @@
     "nombre" : "Gastos Médicos"
   }, {
     "nombre" : "Regalos"
-  }, {
-    "nombre" : "caca"
   } ],
   "cuentas" : [ {
     "tipoImplementacion" : "CuentaPersonal",

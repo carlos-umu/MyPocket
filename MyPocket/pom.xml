@@ -91,7 +91,7 @@
             <artifactId>javafx-maven-plugin</artifactId>
             <version>0.0.8</version>
             <configuration>
-                <mainClass>umu.tds.app.App</mainClass>
+                <mainClass>umu.tds.app.Launcher</mainClass>
             </configuration>
         </plugin>
 
